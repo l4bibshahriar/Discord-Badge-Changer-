@@ -902,3 +902,98 @@ body {
 @media (max-width: 480px) {
     .project-footer { padding-bottom: 18px; }
 }
+
+/* Compact layout: keep the author watermark visible at normal browser zoom. */
+body {
+    min-height: 100vh;
+    height: auto;
+    justify-content: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 12px;
+}
+
+.container.glass-panel {
+    flex: 0 0 auto;
+    max-width: 500px;
+}
+
+.header {
+    padding: 26px 26px 12px;
+}
+
+.header-logo-wrapper {
+    margin-bottom: 10px;
+}
+
+.header-logo {
+    width: 48px;
+    height: 48px;
+}
+
+.main-content {
+    padding: 0 26px 18px;
+}
+
+.token-section,
+.profile-section {
+    margin-bottom: 22px;
+}
+
+.badge-selection h3 {
+    margin-bottom: 10px;
+}
+
+.badge-options {
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.badge-option {
+    padding: 18px 8px;
+}
+
+.badge-icon {
+    margin-bottom: 8px;
+}
+
+.badge-icon img {
+    width: 48px;
+    height: 48px;
+}
+
+.action-buttons {
+    margin-bottom: 14px;
+}
+
+.premium-btn {
+    padding-top: 13px;
+    padding-bottom: 13px;
+}
+
+.project-footer {
+    padding: 0 18px 14px;
+}
+
+.watermark-button {
+    padding: 8px 14px;
+    font-size: 11px;
+}
+
+@media screen and (max-width: 520px) {
+    body {
+        padding: 10px;
+    }
+
+    .header {
+        padding: 22px 18px 10px;
+    }
+
+    .main-content {
+        padding: 0 18px 16px;
+    }
+
+    .project-footer {
+        padding-bottom: 12px;
+    }
+}
