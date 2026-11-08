@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "installCommand": "echo 'Skipping Electron-only dependencies for the static web deployment'",
+  "buildCommand": "node build-web.js",
+  "outputDirectory": "dist"
+}
